@@ -219,6 +219,15 @@ LLM_SPEC_LIBRARY = {
         p_bytes=2,
         m_params=1.23e9,
     ),
+    "qwen3-32b": LLMSpec(
+        llm_name="qwen3-32b",
+        n_layers=64,
+        n_heads=64,
+        d_head=128,
+        d_model=5120,
+        p_bytes=2,
+        m_params=32.8e9,
+    ),
     # Mistral (dense).
     "mistral-123b-v2": LLMSpec(  # Mistral-Large-Instruct-2407 (123B)
         llm_name="mistral-123b-v2",
